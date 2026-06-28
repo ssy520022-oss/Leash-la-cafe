@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ليش لا كافيه</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبة الأيقونات الفاخرة المحدثة -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- الأزرار العائمة في الزاوية العلوية -->
+    <button class="visual-toggle-btn" onclick="toggleVisualMode()">
+        <span class="pulse-ring"></span>✨
+    </button>
+    <button class="dvd-toggle-btn" onclick="toggleMatrixMode(event)">
+        🌗
+    </button>
+
+    <!-- قسم الهيدر / الخلفية المتحركة والشعار -->
+    <header class="slider-header">
+        <div class="slider-container">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=600" alt="كافيه">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600" alt="قهوة">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600" alt="مقهى دافئ">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=600" alt="حبات القهوة">
+        </div>
+        <div class="logo-overlay">
+            <div class="logo">☕ ليش لا؟</div>
+        </div>
+    </header>
+
+    <!-- الخط المتحرك الذي يحتوي على فنجان قهوة يتحرك ذهاباً وإياباً -->
+    <div class="coffee-divider">
+        <div class="moving-cup">☕</div>
+    </div>
+
+    <!-- القسم الرئيسي (الترحيب والمؤثرات) -->
+    <section class="hero">
+        <p class="elegant-text">
+            لدينا أفضل أنواع القهوة.. قهوة تكاد من لذتها تلامس عقلك.<br>
+            ✦✦✦<br>
+            مع الجو المشمس الجميل صباحاً.. والداكن كالقهوة مساءً.<br>
+            نوفر جميع أنواع الفعاليات والتنظيمات الاستثنائية...<br>
+            ✦✦✦<br>
+            ابدأ يومك بكأس قهوة، هل جوابك لا؟<br>
+            <span>إذن.. ليش لا!</span>
+        </p>
+
+        <!-- أزرار التواصل المحدثة (مكبرة، واحدة تلو الأخرى مع أسماء البرامج) -->
+        <div class="social-vertical-container">
+            <div class="social-block">
+                <a href="tel:+201010129682" class="social-btn phone" title="اتصال هاتفي"><i class="fa-solid fa-phone"></i></a>
+                <span class="app-name">الهاتف</span>
+            </div>
+            
+            <div class="social-block">
+                <a href="https://wa.me/201010129682" class="social-btn whatsapp" title="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+                <span class="app-name">واتساب</span>
+            </div>
+            
+            <div class="social-block">
+                <a href="https://instagram.com" class="social-btn instagram" title="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+                <span class="app-name">إنستغرام</span>
+            </div>
+            
+            <div class="social-block">
+                <a href="https://facebook.com" class="social-btn facebook" title="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+                <span class="app-name">فيسبوك</span>
+            </div>
+            
+            <div class="social-block">
+                <a href="https://tiktok.com" class="social-btn tiktok" title="تيك توك"><i class="fa-brands fa-tiktok"></i></a>
+                <span class="app-name">تيك توك</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم مميزات المقهى التفاعلي المطور -->
+    <div class="features-accordion">
+        <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span class="icon-box">☕</span>
+                <h3>مشروباتنا الاستثنائية</h3>
+            </button>
+            <div class="accordion-content">
+                <p>من عبير القهوة الفاخرة ذات الرائحة الأخّاذة، إلى الفرايبيه الكريمي المنعش والمبتكر؛ نُحضّر لك كل كوب بعناية فائقة وشغف ليكون لوحة فنية تُداعب حواسك.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span class="icon-box">🍦</span>
+                <h3>مذاقات وحلويات ساحرة</h3>
+            </button>
+            <div class="accordion-content">
+                <p>تذوق البان كيك الخفيف، والوافل المقرمش، والكريب الغني بالشوكولاتة الفاخرة، الممزوجة بقطع الفواكه الطازجة لتبني لك تجربة حلوة لا تُنسى بجانب قهوتك المفضلة.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span class="icon-box">🎉</span>
+                <h3>مملكة الصغار والبهجة</h3>
+            </button>
+            <div class="accordion-content">
+                <p>مساحة آمنة ومفعمة بالمرح مخصصة لأطفالكم، تجعل من "بلازا كافيه" المكان الأرقى لتنظيم أعياد الميلاد السعيدة، الحفلات الخاصة، والخطوبات وسط أجواء منسقة ومبهرة.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span class="icon-box">🛋️</span>
+                <h3>ملاذ الراحة والهدوء</h3>
+            </button>
+            <div class="accordion-content">
+                <p>استرخِ في زوايا كافيهنا الدافئة، واقضِ أمتع الأوقات الهادئة مع الأصدقاء أو العائلة، لتعيش تجربة استثنائية تجمع بسلاسة بين روعة المذاق وراحة المكان.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم معلومات العمل والعنوان الفاخر -->
+    <section class="info-section">
+        <div class="info-card-premium">
+            <div class="card-icon">⏳</div>
+            <h2>مواعيد العمل</h2>
+            <p>كل يوم عدا الجمعة</p>
+            <span class="time-highlight">من 9:00 صباحاً حتى 1:00 بعد منتصف الليل</span>
+        </div>
+        
+        <!-- بطاقة موقعنا مع رابط خريطة تفاعلي يفتح تلقائياً -->
+        <a href="https://maps.google.com/?q=الحمراء,دمشق,سوريا" target="_blank" class="info-card-premium map-link-card">
+            <div class="card-icon">📍</div>
+            <h2>موقعنا (اضغط للذهاب)</h2>
+            <p>سوريا ✦ دمشق<br>شارع الحمراء الرئيسي</p>
+            <span class="map-btn-text">🗺️ فتح الخريطة تلقائياً</span>
+        </a>
+    </section>
+
+    <!-- أكواد الـ JavaScript والتحكم بالمؤثرات البصرية الحديثة -->
+    <script>
+    // 1. كود الأكورديون
+    function toggleAccordion(header) {
+        const item = header.parentElement;
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
+        if (!isActive) {
+            item.classList.add('active');
+        }
+    }
+
+    // 2. زر النيون المتوهج الشامل (يجعل كل نصوص الصفحة تتوهج بالكامل)
+    function toggleVisualMode() {
+        document.body.classList.toggle('party-neon-mode');
+    }
+
+    // 3. تأثير رقمي بديل ومبهر عن الـ DVD (تأثير مصفوفة المصفوفات النيون الطافية الرقمية)
+    function toggleMatrixMode(event) {
+        event.stopPropagation();
+        const accordion = document.querySelector('.features-accordion');
+        accordion.classList.toggle('matrix-pulse-effect');
+    }
+
+    // إلغاء تأثير المصفوفة عند الضغط في أي مكان بالشاشة
+    document.addEventListener('click', function() {
+        const accordion = document.querySelector('.features-accordion');
+        accordion.classList.remove('matrix-pulse-effect');
+    });
+    </script>
+
+</body>
+</html>
